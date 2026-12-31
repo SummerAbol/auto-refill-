@@ -1,0 +1,11 @@
+id = "my_auto_refill"
+name = "My Auto Refill"
+version = "2.0.0"
+description = "Restocks your hand and totem from your inventory. Ported from Auto Refill (MIT)."
+authors = ["奶糖也不是很甜", "Me"]
+license = "MIT"
+api = "0.1"
+side = "client"
+capabilities = ["game-read", "input"]
+experimental = ["input"]
+minecraft = "26.3"
